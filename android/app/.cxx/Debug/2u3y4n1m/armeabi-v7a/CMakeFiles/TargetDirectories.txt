@@ -1,0 +1,2 @@
+C:/Users/s0uvi/StudioProjects/ModistaWearsAdmin/android/app/.cxx/Debug/2u3y4n1m/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/s0uvi/StudioProjects/ModistaWearsAdmin/android/app/.cxx/Debug/2u3y4n1m/armeabi-v7a/CMakeFiles/rebuild_cache.dir

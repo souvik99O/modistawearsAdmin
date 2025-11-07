@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "251870089829",
+    "project_id": "modistawears-3e4c2",
+    "storage_bucket": "modistawears-3e4c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251870089829:android:926be7557802d54edeac8c",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBpfpdVAvFEMFS6g5F5AypYP2q0Tdt3Eg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251870089829:android:9166bee9ad003ed4deac8c",
+        "android_client_info": {
+          "package_name": "com.example.modistawearsadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBpfpdVAvFEMFS6g5F5AypYP2q0Tdt3Eg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
